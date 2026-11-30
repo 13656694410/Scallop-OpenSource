@@ -3,6 +3,8 @@
 面向 Unity 2D / URP 2D（像素风、俯视角模拟经营、RPG、沙盒建造）的**零业务耦合、可直接接入的底层技术模块合集**。  
 所有模块均已剥离具体游戏业务逻辑与美术资源，仅保留泛用的核心算法、Shader/HLSL 与极简数据接口。
 
+> 🔗 **姊妹开源项目（自制开源中文像素字体）**：[萌豆像素字体 CutePixel Font (16×16 & 12×12 平面版 + 原生 COLR/CPAL 3D 立体阴影版)](https://github.com/ASMALLSHELL/CutePixel-Font)
+
 ---
 
 ## 模块目录索引
