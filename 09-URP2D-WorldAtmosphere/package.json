@@ -1,0 +1,10 @@
+{
+  "name": "com.unity2dgems.world-atmosphere",
+  "version": "1.0.0",
+  "displayName": "Unity2D Gems - URP 2D 24-Hour World Atmosphere & 4-Volume Grading",
+  "description": "Code-driven 24-hour cinematic color temperature gradients, low-sun warmth, global shadow tinting, and 4 runtime zero-asset URP Global Volumes (Day/Night/Dawn/Dusk) for Unity 2D / URP 2D.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "14.0.0"
+  }
+}

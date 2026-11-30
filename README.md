@@ -20,6 +20,7 @@
 | **[06-URP2D-TiltShift-DoF](./06-URP2D-TiltShift-DoF)** | 正交 2D 相机没有深度图，常规景深失效或糊成马赛克 | ~70 行 URP `ScriptableRendererFeature` + 艺术像素密度自适应 16-Tap 双环移轴散景 |
 | **[07-PixelCamera-SmoothPan](./07-PixelCamera-SmoothPan)** | 点采样像素地面在慢速/斜向平移时纹理闪烁蠕动 | 亚像素连续位移累加器 + 渲染目标像素步长对齐 + 外部切镜自动重锚定 |
 | **[08-Chunked-DirtyRect-Tracker](./08-Chunked-DirtyRect-Tracker)** | 大地图每帧全图扫描刷新耗时数十毫秒、暂停丢事件 | `16×16` 分块多游标版本号追踪器 `ChunkVersionTracker` + 写入自动标脏数组 `TrackedGridArray<T>` |
+| **[09-URP2D-WorldAtmosphere](./09-URP2D-WorldAtmosphere)** | 2D 昼夜交替线性调暗像“蒙灰黑纱”、黄昏平淡、夜灯无光晕 | 上下午 10 节点钟表环境光梯度、`<35°` 晚霞暖阳与 `_WorldShadowTint` 阴影染色、4 重零资产运行时 URP Global Volume + `0.95` 低阈值路灯 Bloom |
 
 ---
 
@@ -27,13 +28,14 @@
 
 ### 方式一：直接拷贝所需文件夹（最简单）
 每个编号目录都是独立命名空间（`Unity2DGems.*`）：
-1. 如果你只需要单个独立模块（如 `05-2D-Rain-And-Puddles`、`06-URP2D-TiltShift-DoF`、`07-PixelCamera-SmoothPan`、`08-Chunked-DirtyRect-Tracker`），直接把该文件夹拖进你的 Unity `Assets/` 目录即可编译。
+1. 如果你只需要单个独立模块（如 `05-2D-Rain-And-Puddles`、`06-URP2D-TiltShift-DoF`、`07-PixelCamera-SmoothPan`、`08-Chunked-DirtyRect-Tracker`、`09-URP2D-WorldAtmosphere`），直接把该文件夹拖进你的 Unity `Assets/` 目录即可编译。
 2. 如果使用 `01-DualGrid-Tilemap` 或 `02-Floor-Transitions-And-Normal`，同时拖入 `00-Common-Abstractions` 即可。
 
 ### 方式二：Unity Package Manager (UPM) 按子目录安装
 打开 Unity `Window -> Package Manager -> + -> Add package from git URL...`，填入仓库地址加 `?path=/子目录名`，例如：
 ```text
 https://github.com/ASMALLSHELL/Scallop-OpenSource.git?path=/06-URP2D-TiltShift-DoF
+https://github.com/ASMALLSHELL/Scallop-OpenSource.git?path=/09-URP2D-WorldAtmosphere
 ```
 
 ---
