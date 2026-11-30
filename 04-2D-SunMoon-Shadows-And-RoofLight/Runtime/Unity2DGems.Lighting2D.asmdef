@@ -1,0 +1,14 @@
+{
+  "name": "Unity2DGems.Lighting2D",
+  "rootNamespace": "Unity2DGems.Lighting2D",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

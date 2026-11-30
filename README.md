@@ -1,0 +1,41 @@
+# 扇贝的开源仓库 · Unity 2D 源码拆解合集 (Scallop-OpenSource)
+
+面向 Unity 2D / URP 2D（像素风、俯视角模拟经营、RPG、沙盒建造）的**零业务耦合、可直接接入的底层技术模块合集**。  
+所有模块均已剥离具体游戏业务逻辑与美术资源，仅保留泛用的核心算法、Shader/HLSL 与极简数据接口。
+
+---
+
+## 模块目录索引
+
+| 编号与目录 | 核心解决痛点 | 关键算法与文件 |
+| :--- | :--- | :--- |
+| **[00-Common-Abstractions](./00-Common-Abstractions)** | 渲染层与游戏地图存档强耦合 | `IGrid2D` 只读网格接口 + `ArrayGrid2D` 开箱即用数组适配器 |
+| **[01-DualGrid-Tilemap](./01-DualGrid-Tilemap)** | 传统 Autotile 需画 47 张转角图且接缝僵硬 | `(-0.5, -0.5)` 半格世界偏移双网格 + `SW/SE/NW/NE` 4 位掩码（仅需 15 张图） |
+| **[02-Floor-Transitions-And-Normal](./02-Floor-Transitions-And-Normal)** | 2D 铺地砖像剪纸贴片、压草压岸石、平涂死光 | `4×4` 相位锁定与质数哈希、`0.5` 半格 `1/4` 象限掏空、`RGBA32` 水沙崖连通图、次级法线斜阳受光 |
+| **[03-2D-Pixel-Water-Shader](./03-2D-Pixel-Water-Shader)** | 海/河/湖各自建网格浪费性能、倒影锯齿破碎 | 零额外网格同源像素水面（焦散/推进白沫/平静内湖自动分流）+ 整数纹素正弦折光倒影 |
+| **[04-2D-SunMoon-Shadows-And-RoofLight](./04-2D-SunMoon-Shadows-And-RoofLight)** | 大量 `ShadowCaster2D` 掉帧、日夜切换影子瞬移 | 日/月双轨平滑投影求解器、零 `Light2D` 地面阴影、2.5D 立面宏法线与高度图软遮挡 |
+| **[05-2D-Rain-And-Puddles](./05-2D-Rain-And-Puddles)** | 粒子系统下大雨几百个 DrawCall 与 GC 抖动 | 零 GC 动态网格批处理：全视口斜雨丝 + 双环透视椭圆涟漪严格固定 **2 DrawCall** |
+| **[06-URP2D-TiltShift-DoF](./06-URP2D-TiltShift-DoF)** | 正交 2D 相机没有深度图，常规景深失效或糊成马赛克 | ~70 行 URP `ScriptableRendererFeature` + 艺术像素密度自适应 16-Tap 双环移轴散景 |
+| **[07-PixelCamera-SmoothPan](./07-PixelCamera-SmoothPan)** | 点采样像素地面在慢速/斜向平移时纹理闪烁蠕动 | 亚像素连续位移累加器 + 渲染目标像素步长对齐 + 外部切镜自动重锚定 |
+| **[08-Chunked-DirtyRect-Tracker](./08-Chunked-DirtyRect-Tracker)** | 大地图每帧全图扫描刷新耗时数十毫秒、暂停丢事件 | `16×16` 分块多游标版本号追踪器 `ChunkVersionTracker` + 写入自动标脏数组 `TrackedGridArray<T>` |
+
+---
+
+## 两种使用方式
+
+### 方式一：直接拷贝所需文件夹（最简单）
+每个编号目录都是独立命名空间（`Unity2DGems.*`）：
+1. 如果你只需要单个独立模块（如 `05-2D-Rain-And-Puddles`、`06-URP2D-TiltShift-DoF`、`07-PixelCamera-SmoothPan`、`08-Chunked-DirtyRect-Tracker`），直接把该文件夹拖进你的 Unity `Assets/` 目录即可编译。
+2. 如果使用 `01-DualGrid-Tilemap` 或 `02-Floor-Transitions-And-Normal`，同时拖入 `00-Common-Abstractions` 即可。
+
+### 方式二：Unity Package Manager (UPM) 按子目录安装
+打开 Unity `Window -> Package Manager -> + -> Add package from git URL...`，填入仓库地址加 `?path=/子目录名`，例如：
+```text
+https://github.com/ASMALLSHELL/Scallop-OpenSource.git?path=/06-URP2D-TiltShift-DoF
+```
+
+---
+
+## 环境要求与开源协议
+- **推荐引擎版本**：Unity `2022.3 LTS` 或更高版本（Shader 模块基于 **Universal Render Pipeline (URP) 2D**）。
+- **开源协议**：[MIT License](./LICENSE) — 可自由用于个人或商业游戏项目。

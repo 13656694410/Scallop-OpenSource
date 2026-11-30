@@ -1,0 +1,7 @@
+{
+  "name": "com.unity2dgems.water-2d",
+  "version": "1.0.0",
+  "displayName": "Unity2D Gems - Unified Pixel Water & Reflection Shaders",
+  "description": "Zero-extra-mesh unified sea, river, and lake pixel water shader with Voronoi caustics, shore surf, rain puddles, and quantized texel reflections.",
+  "unity": "2022.3"
+}

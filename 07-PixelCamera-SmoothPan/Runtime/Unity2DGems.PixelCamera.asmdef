@@ -1,0 +1,14 @@
+{
+  "name": "Unity2DGems.PixelCamera",
+  "rootNamespace": "Unity2DGems.PixelCamera",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

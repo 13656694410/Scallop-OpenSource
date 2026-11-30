@@ -1,0 +1,44 @@
+# Unity generated folders (if opened inside a test project)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]serSettings/
+
+# IDE & OS files
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Never commit binary media or private art/font assets
+*.png
+*.jpg
+*.jpeg
+*.tga
+*.psd
+*.aseprite
+*.ttf
+*.otf
+*.wav
+*.mp3
+*.ogg
+*.mp4
+*.mov

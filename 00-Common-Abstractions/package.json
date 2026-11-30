@@ -1,0 +1,7 @@
+{
+  "name": "com.unity2dgems.common",
+  "version": "1.0.0",
+  "displayName": "Unity2D Gems - Common Abstractions",
+  "description": "Decoupled 2D grid, surface classification, and elevation read-only interfaces shared across Unity2D Tech Gems modules.",
+  "unity": "2022.3"
+}

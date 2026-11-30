@@ -1,0 +1,7 @@
+{
+  "name": "com.unity2dgems.weather-2d",
+  "version": "1.0.0",
+  "displayName": "Unity2D Gems - 2-DrawCall Rain & Ripples",
+  "description": "Zero-GC dynamic mesh batching for camera-locked pixel rain streaks and dual-ring perspective water/ground ripples in 2 draw calls.",
+  "unity": "2022.3"
+}

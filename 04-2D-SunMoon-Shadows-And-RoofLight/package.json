@@ -1,0 +1,7 @@
+{
+  "name": "com.unity2dgems.lighting-2d",
+  "version": "1.0.0",
+  "displayName": "Unity2D Gems - Dual-Track Sun/Moon Shadows & Building Lighting",
+  "description": "Zero-Light2D celestial sun/moon ground shadows, 2.5D facade macro-normal rotation, and bilinear height-map sun occlusion.",
+  "unity": "2022.3"
+}

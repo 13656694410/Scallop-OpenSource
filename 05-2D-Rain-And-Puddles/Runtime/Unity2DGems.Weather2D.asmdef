@@ -1,0 +1,14 @@
+{
+  "name": "Unity2DGems.Weather2D",
+  "rootNamespace": "Unity2DGems.Weather2D",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

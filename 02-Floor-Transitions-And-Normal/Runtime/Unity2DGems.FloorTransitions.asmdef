@@ -1,0 +1,16 @@
+{
+  "name": "Unity2DGems.FloorTransitions",
+  "rootNamespace": "Unity2DGems.FloorTransitions",
+  "references": [
+    "Unity2DGems.Common"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

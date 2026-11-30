@@ -1,0 +1,7 @@
+{
+  "name": "com.unity2dgems.pixel-camera",
+  "version": "1.0.0",
+  "displayName": "Unity2D Gems - Subpixel-Accumulated Pixel Camera Pan",
+  "description": "Eliminates point-sampled pixel-art shimmer during diagonal or slow orthographic camera panning without losing subpixel input.",
+  "unity": "2022.3"
+}

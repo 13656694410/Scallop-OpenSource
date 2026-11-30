@@ -1,0 +1,10 @@
+{
+  "name": "com.unity2dgems.floor-transitions",
+  "version": "1.0.0",
+  "displayName": "Unity2D Gems - Floor Transitions & Normal Sun Lighting",
+  "description": "4x4 world-phase & prime-hash tiles, 0.5 half-grid quadrant hollowing, RGBA32 sand/cliff/shore contact shaders, and URP 2D normal-mapped directional sun lighting.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity2dgems.common": "1.0.0"
+  }
+}

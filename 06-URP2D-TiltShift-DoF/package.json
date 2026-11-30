@@ -1,0 +1,10 @@
+{
+  "name": "com.unity2dgems.tiltshift-dof",
+  "version": "1.0.0",
+  "displayName": "Unity2D Gems - URP 2D Orthographic Tilt-Shift DoF",
+  "description": "Lightweight 70-line URP ScriptableRendererFeature and 16-tap dual-ring shader for pixel-density-aware orthographic 2D tilt-shift depth of field.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "14.0.0"
+  }
+}

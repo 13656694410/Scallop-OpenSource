@@ -1,0 +1,10 @@
+{
+  "name": "com.unity2dgems.dual-grid",
+  "version": "1.0.0",
+  "displayName": "Unity2D Gems - Dual-Grid Tilemap",
+  "description": "Half-cell (-0.5, -0.5) dual-grid autotiling layer using 16 corner-bitmask tiles instead of 47-tile blobs.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity2dgems.common": "1.0.0"
+  }
+}

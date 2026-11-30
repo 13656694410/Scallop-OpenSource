@@ -1,0 +1,7 @@
+{
+  "name": "com.unity2dgems.chunk-tracker",
+  "version": "1.0.0",
+  "displayName": "Unity2D Gems - Chunked Dirty-Rect Tracker",
+  "description": "Multi-cursor chunk version tracker and write-intercepting grid array for sub-millisecond incremental large-map updates.",
+  "unity": "2022.3"
+}
