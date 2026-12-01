@@ -1,0 +1,7 @@
+{
+  "name": "com.unity2dgems.procedural-world-gen",
+  "version": "1.0.0",
+  "displayName": "Unity2D Gems - Deterministic 2D Procedural World Generation",
+  "description": "Zero-dependency pure C# deterministic 2D procedural world pipeline: integer avalanche hash, max-heap priority frontier, layered eastern coast / polar mirror lake carving, safe bridge & highway placement, BFS rollback plateaus, zero-save water body classification, and 5-point connectivity validation.",
+  "unity": "2022.3"
+}

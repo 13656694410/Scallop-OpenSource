@@ -1,0 +1,14 @@
+{
+  "name": "Unity2DGems.ProceduralWorldGen",
+  "rootNamespace": "Unity2DGems.ProceduralWorldGen",
+  "references": [],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
