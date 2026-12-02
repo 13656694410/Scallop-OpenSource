@@ -22,6 +22,7 @@
 | **[08-Chunked-DirtyRect-Tracker](./08-Chunked-DirtyRect-Tracker)** | 大地图每帧全图扫描刷新耗时数十毫秒、暂停丢事件 | `16×16` 分块多游标版本号追踪器 `ChunkVersionTracker` + 写入自动标脏数组 `TrackedGridArray<T>` |
 | **[09-URP2D-WorldAtmosphere](./09-URP2D-WorldAtmosphere)** | 2D 昼夜交替线性调暗像“蒙灰黑纱”、黄昏平淡、夜灯无光晕 | 上下午 10 节点钟表环境光梯度、`<35°` 晚霞暖阳与 `_WorldShadowTint` 阴影染色、4 重零资产运行时 URP Global Volume + `0.95` 低阈值路灯 Bloom |
 | **[10-Procedural-2D-World-Gen](./10-Procedural-2D-World-Gen)** | 柏林噪声切出数十个碎孤岛、细胞自动机无海河、WFC 大图死锁 | 纯 C# 五步确定性世界管线：整数雪崩哈希 + 最大堆边界生长、东海岸渐宽大河双木桥与极坐标镜湖、干道寻优 + 高台落子 BFS 回滚、零存档分海河湖与五项出厂强校验 |
+| **[11-2D-Pixel-Tree-Wind](./11-2D-Pixel-Tree-Wind)** | 像素树风场分带撕裂、整像素突跳、摆大被网格切平、挂果悬空与落叶无受光 | ~95 行 `PixelTreeWind.hlsl`：底部 25% 锁根 + `h²` 连续弯曲 + 跨树行进阵风、`±4px` 顶点外扩防切边、果簇同源偏移 + 零 `Update` GPU 阻尼采摘震动、动态宏法线受光飘叶 |
 
 ---
 
@@ -29,7 +30,7 @@
 
 ### 方式一：直接拷贝所需文件夹（最简单）
 每个编号目录都是独立命名空间（`Unity2DGems.*`）：
-1. 如果你只需要单个独立模块（如 `05-2D-Rain-And-Puddles`、`06-URP2D-TiltShift-DoF`、`07-PixelCamera-SmoothPan`、`08-Chunked-DirtyRect-Tracker`、`09-URP2D-WorldAtmosphere`、`10-Procedural-2D-World-Gen`），直接把该文件夹拖进你的 Unity `Assets/` 目录即可编译。
+1. 如果你只需要单个独立模块（如 `05-2D-Rain-And-Puddles`、`06-URP2D-TiltShift-DoF`、`07-PixelCamera-SmoothPan`、`08-Chunked-DirtyRect-Tracker`、`09-URP2D-WorldAtmosphere`、`10-Procedural-2D-World-Gen`、`11-2D-Pixel-Tree-Wind`），直接把该文件夹拖进你的 Unity `Assets/` 目录即可编译。
 2. 如果使用 `01-DualGrid-Tilemap` 或 `02-Floor-Transitions-And-Normal`，同时拖入 `00-Common-Abstractions` 即可。
 
 ### 方式二：Unity Package Manager (UPM) 按子目录安装
@@ -38,6 +39,7 @@
 https://github.com/ASMALLSHELL/Scallop-OpenSource.git?path=/06-URP2D-TiltShift-DoF
 https://github.com/ASMALLSHELL/Scallop-OpenSource.git?path=/09-URP2D-WorldAtmosphere
 https://github.com/ASMALLSHELL/Scallop-OpenSource.git?path=/10-Procedural-2D-World-Gen
+https://github.com/ASMALLSHELL/Scallop-OpenSource.git?path=/11-2D-Pixel-Tree-Wind
 ```
 
 ---

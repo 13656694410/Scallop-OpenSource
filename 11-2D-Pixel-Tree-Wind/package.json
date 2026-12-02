@@ -1,0 +1,10 @@
+{
+  "name": "com.unity2dgems.pixel-tree-wind",
+  "version": "1.0.0",
+  "displayName": "Unity2D Gems - 2D Pixel Tree Wind & Normal-Mapped Windblown Leaves",
+  "description": "Zero-tearing, continuous h^2 pixel-art tree canopy wind HLSL shader with +/-4px vertex expansion, synchronized fruit/attachment sway, zero-Update GPU damped harvest shake, and normal-mapped drifting leaves for Unity 2D / URP 2D.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.render-pipelines.universal": "14.0.0"
+  }
+}
